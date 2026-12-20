@@ -1,0 +1,26 @@
+#镜像源
+DOMAIN-SUFFIX,m.daocloud.io
+DOMAIN-SUFFIX,xuanyuan.me
+DOMAIN-SUFFIX,docker.cnb.cool
+DOMAIN-SUFFIX,mirrors.tuna.tsinghua.edu.cn
+DOMAIN-SUFFIX,mirrors.ustc.edu.cn
+DOMAIN-SUFFIX,mirror.sjtu.edu.cn
+DOMAIN-SUFFIX,mirror.nju.edu.cn
+DOMAIN-SUFFIX,mirror.iscas.ac.cn
+DOMAIN-SUFFIX,aliyuncs.com
+DOMAIN-SUFFIX,tencentyun.com
+DOMAIN-SUFFIX,myhuaweicloud.com
+
+# ai
+DOMAIN-SUFFIX,opencode.ai
+
+# Steam 相关
+DOMAIN-SUFFIX,steamserver.net
+DOMAIN-SUFFIX,steamcontent.com
+DOMAIN-SUFFIX,steamchina.com
+IP-ASN,32590,no-resolve
+
+#linux
+DOMAIN-SUFFIX,noctalia.dev
+
+IP-CIDR,100.64.0.0/10
